@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KriyaLokal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="logo">KriyaLokal</div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Products</a>
+      <a href="#">Workshop</a>
+      <a href="#">About Us</a>
+      <a href="#">Ordering</a>
+    </nav>
+    <div class="header-icons">
+      <button>🔍</button>
+      <button>✉️</button>
+      <span class="user-name">Waneda Abel</span>
+      <button>👤</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Temukan Seni Kriyalokal</h1>
+      <p>Jelajahi koleksi karya kerajinan tangan pilihan kami...</p>
+      <a href="#" class="btn">Shop Now</a>
+    </div>
+  </section>
+
+  <!-- PRODUK UNGGULAN -->
+  <section class="produk-unggulan">
+    <h2>Produk Unggulan</h2>
+    <div class="produk-list">
+      <div class="produk-item">
+        <img src="tas rajut.png" alt="Tas Rajut">
+        <h3>Tas Rajut Buatan Tangan</h3>
+        <p>Tas rajutan unik dengan pola yang unik.</p>
+      </div>
+      <div class="produk-item">
+        <img src="dompet.png" alt="Dompet Kulit">
+        <h3>Dompet Kulit</h3>
+        <p>Dompet kulit elegan dengan banyak kompartemen.</p>
+      </div>
+      <div class="produk-item">
+        <img src="ganci.png" alt="Gantungan Kunci">
+        <h3>Gantungan Kunci Buatan Tangan</h3>
+        <p>Gantungan kunci buatan tangan dengan desain unik.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKSHOP -->
+  <section class="workshop">
+    <h2>Workshop</h2>
+    <table>
+      <tr>
+        <th>Tanggal</th>
+        <th>Waktu</th>
+        <th>Kegiatan</th>
+        <th>Biaya</th>
+      </tr>
+      <tr>
+        <td>20 Juli 2024</td>
+        <td>10:00 – 12:00</td>
+        <td>Membuat Keramik</td>
+        <td>Rp 250.000</td>
+      </tr>
+      <tr>
+        <td>27 Juli 2024</td>
+        <td>14:00 – 16:00</td>
+        <td>Membatik</td>
+        <td>Rp 300.000</td>
+      </tr>
+      <tr>
+        <td>3 Agustus 2024</td>
+        <td>11:00 – 13:00</td>
+        <td>Merajut</td>
+        <td>Rp 200.000</td>
+      </tr>
+    </table>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about">
+    <h3>Deskripsi Kegiatan</h3>
+    <p>Ikuti workshop kerajinan tangan kami dan pelajari berbagai teknik dari para ahli. 
+    Setiap workshop akan memberikan pengalaman langsung dalam menciptakan karya seni Anda sendiri. 
+    Bahan-bahan akan disediakan.</p>
+    <h3>About KriyaLokal</h3>
+    <p>KriyaLokal adalah UMKM kerajinan tangan yang berdedikasi untuk melestarikan dan mempromosikan kerajinan tradisional Indonesia. 
+    Kami menawarkan beragam produk kerajinan tangan, mulai dari tas rajut hingga dompet kulit dan gantungan kunci, semuanya dibuat dengan cermat dan teliti. 
+    Misi kami adalah memberdayakan perajin lokal dan berbagi kisah mereka dengan dunia.</p>
+  </section>
+
+  <!-- ARTISANS -->
+  <section class="artisans">
+    <h2>Meet Our Artisans</h2>
+    <div class="artisan-list">
+      <div>
+        <img src="ayu.png" alt="Ayu Lestari">
+        <h4>Ayu Lestari</h4>
+        <p>Penenun dari Bali </p>
+      </div>
+      <div>
+        <img src="budi.png" alt="Budi Santoso">
+        <h4>Budi Santoso</h4>
+        <p>Pengukir kayu dari Jepara</p>
+      </div>
+      <div>
+        <img src="cidew.png" alt="Citra Dewi">
+        <h4>Citra Dewi</h4>
+        <p>Seniman keramik dari Yogyakarta</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- KOLEKSI PRODUK -->
+  <section class="koleksi">
+    <h2>Koleksi Produk</h2>
+    <div class="koleksi-list">
+      <div><img src="tas.png"><p>Tas Anyaman</p></div>
+      <div><img src="keramik.png"><p>Keramik Hias</p></div>
+      <div><img src="patung.png"><p>Patung Kayu</p></div>
+      <div><img src="batik.png"><p>Batik Tulis</p></div>
+      <div><img src="perhiasan.png"><p>Perhiasan Perak</p></div>
+    </div>
+  </section>
+
+  <!-- ORDER FORM -->
+  <section class="order-form">
+    <h2>Order Form</h2>
+    <form>
+      <input type="text" placeholder="Full Name">
+      <input type="email" placeholder="Email">
+      <input type="text" placeholder="Phone Number">
+      <input type="text" placeholder="Product Name">
+      <input type="number" placeholder="Quantity">
+      <textarea placeholder="Additional Notes"></textarea>
+      <div class="payment-method">
+        <label><input type="radio" name="payment"> Bank Transfer</label>
+        <label><input type="radio" name="payment"> Cash on Delivery</label>
+        <label><input type="radio" name="payment"> E-Wallet</label>
+      </div>
+      <button type="submit" class="btn-submit">Submit Order</button>
+    </form>
+  </section>
+</body>
+</html>

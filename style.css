@@ -1,0 +1,110 @@
+/* style.css */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+}
+
+header .logo {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #333;
+}
+
+.header-icons button {
+  background: none;
+  border: none;
+  margin-left: 8px;
+  font-size: 16px;
+}
+
+.hero {
+  background: url('homee.png') center/cover no-repeat;
+  padding: 100px 40px;
+  color: white;
+}
+
+.hero h1 {
+  font-size: 32px;
+}
+
+.hero .btn {
+  background: orange;
+  padding: 10px 20px;
+  text-decoration: none;
+  color: white;
+  border-radius: 5px;
+}
+
+section {
+  padding: 40px;
+}
+
+.produk-list {
+  display: flex;
+  gap: 20px;
+}
+
+.produk-item img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table th, table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+}
+
+.artisan-list {
+  display: flex;
+  gap: 20px;
+}
+
+.artisan-list img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.koleksi-list {
+  display: flex;
+  gap: 10px;
+}
+
+.koleksi-list img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.order-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.btn-submit {
+  background: #d67c1c;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+}
